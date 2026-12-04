@@ -142,7 +142,7 @@ export function CafeTrail() {
             })}
           </svg>
 
-          <p className="cafe-map-note">Stylized map, not to scale</p>
+          <p className="cafe-map-note">Stylized map</p>
         </div>
       </div>
 

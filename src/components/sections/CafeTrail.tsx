@@ -142,7 +142,7 @@ export function CafeTrail() {
             })}
           </svg>
 
-          <p className="cafe-map-note">Stylized — exact pins live in each card</p>
+          <p className="cafe-map-note">Stylized map, not to scale</p>
         </div>
       </div>
 
@@ -173,7 +173,7 @@ export function CafeTrail() {
               </span>
               <span className="cafe-card-name">{cafe.name}</span>
               <span className="cafe-card-loc">
-                <Icon name="map-pin" size={13} /> {cafe.city}, {cafe.state}
+                {cafe.city}, {cafe.state}
               </span>
               <span className="cafe-card-cta">
                 Open in Google Maps <Icon name="arrow-up-right" size={13} />

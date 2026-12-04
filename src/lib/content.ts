@@ -103,28 +103,28 @@ export interface EcosystemProject {
 
 export const ECOSYSTEM: EcosystemProject[] = [
   {
+    name: "acadeon-nas",
+    description:
+      "Self-hosted object storage with its own owner console, built to be Atur's file vault. Files sit on disks I run, get an integrity check every night and an encrypted copy off-site, and leave only through expiring share links.",
+    tags: ["Next.js", "TypeScript", "Prisma", "PostgreSQL"],
+    url: null,
+    live: true,
+  },
+  {
     name: "acadeon-cli",
     description:
-      "A real terminal in the browser, behind TOTP auth. Turns any device — phone included — into a working shell on the server.",
+      "A real terminal in the browser, so any device, phone included, becomes a working shell on the server. Sign-in comes in layers: an access gate, one-time codes, and automatic blocking of anyone who keeps guessing. Context rooms let different AI tools share one working context through a single key.",
     tags: ["Next.js", "TypeScript", "node-pty"],
     url: null,
     live: true,
   },
   {
-    name: "acadeon-pulse",
+    name: "brain",
     description:
-      "Uptime monitor PWA with escalating push alerts — I hear about an outage before anyone has to tell me.",
-    tags: ["Next.js", "TypeScript", "PWA"],
+      "My assistant's memory drawn as a live 3D map: projects, decisions and notes as connected nodes, rebuilt every night, so I can see how the work links up and where the context is thin.",
+    tags: ["Next.js", "TypeScript", "3D graph"],
     url: null,
     live: true,
-  },
-  {
-    name: "ai_hub_bridge",
-    description:
-      "The gateway that lets me hand work to my assistant from the web or a chat app, with jobs queued and streamed back live.",
-    tags: ["Next.js", "TypeScript", "Supabase Realtime"],
-    url: null,
-    live: false,
   },
 ];
 
@@ -364,7 +364,7 @@ export const NOW = {
     {
       title: "I hear about it first",
       detail:
-        "Escalating push alerts the moment a service drops, so a problem reaches my phone before it reaches anyone using it.",
+        "When a build, a backup or a service fails, an alert lands on my phone, so a problem reaches me before it reaches anyone using it.",
       icon: "check",
     },
   ],
@@ -383,12 +383,12 @@ export const AI_INFRA = {
     {
       title: "Self-hosted and dependable",
       detail:
-        "Runs on infrastructure I administer myself — process supervision, health checks and auto-recovery, so it is available when I need it without being nursed.",
+        "Runs on infrastructure I administer myself — process supervision, health checks and auto-recovery — behind layered sign-in: an access gate, one-time codes and automatic blocking. Available when I need it, without being nursed.",
     },
     {
       title: "Persistent, structured context",
       detail:
-        "A versioned memory layer means it does not start from zero each session. Project state, decisions and open threads carry forward, organised deliberately rather than dumped in.",
+        "A versioned memory layer means it does not start from zero each session. Project state, decisions and open threads carry forward, organised deliberately rather than dumped in — and rebuilt each night into a map I can browse to see what it knows.",
     },
     {
       title: "Directed by written specs",
@@ -403,7 +403,7 @@ export const AI_INFRA = {
     {
       title: "Reachable from anywhere",
       detail:
-        "The same assistant is available from a browser or a chat app through a queued job gateway, so handing off a task does not require sitting at my machine.",
+        "The assistant runs inside my browser terminal, so a phone is enough to brief it, check its work or pick up where it left off. Context rooms let it hand a chosen slice of context to other AI tools through a single shared key.",
     },
     {
       title: "Applied to real day-to-day work",

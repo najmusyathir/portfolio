@@ -66,9 +66,9 @@ export const PROJECT_GROUPS: { label: string; items: ResumeProject[] }[] = [
     label: "Personal / Self-Hosted",
     items: [
       { name: "Atur", desc: "AI-connected personal life assistant — finance, scheduling, meetings, career, tasks.", tags: ["Next.js", "TypeScript", "Prisma", "PostgreSQL"] },
-      { name: "acadeon-cli", desc: "Browser-based PTY terminal with TOTP auth.", tags: ["Next.js", "TypeScript", "node-pty"] },
-      { name: "acadeon-pulse", desc: "Uptime monitor PWA with escalating push alerts.", tags: ["Next.js", "TypeScript", "PWA"] },
-      { name: "ai_hub_bridge", desc: "Async AI job queue bridging the Claude CLI to web and Telegram.", tags: ["Next.js", "TypeScript", "Supabase Realtime"] },
+      { name: "acadeon-nas", desc: "Self-hosted object storage with an owner console, built as Atur's file vault. Nightly integrity checks, an encrypted off-site copy, and expiring share links.", tags: ["Next.js", "TypeScript", "Prisma", "PostgreSQL"] },
+      { name: "acadeon-cli", desc: "Browser-based terminal behind layered sign-in (access gate, one-time codes, automatic blocking), with context rooms that let AI tools share one working context.", tags: ["Next.js", "TypeScript", "node-pty"] },
+      { name: "brain", desc: "My assistant's memory drawn as a live 3D map of projects, decisions and notes, rebuilt every night.", tags: ["Next.js", "TypeScript", "3D graph"] },
       { name: "CPU–Motherboard Compatibility Checker", desc: "Final Year Project (UiTM Melaka) — browser extension that reads a live Lazada cart page and verifies CPU/motherboard compatibility before purchase. FastAPI rules service in Docker on Render.com; compatibility data scraped and normalised from manufacturer specs. Published to the Microsoft Edge add-ons store.", tags: ["JavaScript", "Python", "FastAPI", "Docker", "Data scraping", "Regex"], note: "Awarded Best Industrial Panel Final Year Project (2024)" },
     ],
   },

@@ -27,7 +27,9 @@ export type IconName =
   | "file-text"
   | "history"
   | "sun"
-  | "moon";
+  | "moon"
+  | "copy"
+  | "play";
 
 interface IconProps {
   name: IconName;
@@ -219,6 +221,21 @@ export function Icon({ name, size = 20, className, style, title }: IconProps) {
         <svg {...common} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.7} strokeLinecap="round" strokeLinejoin="round">
           {title && <title>{title}</title>}
           <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z" />
+        </svg>
+      );
+    case "copy":
+      return (
+        <svg {...common} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.7} strokeLinecap="round" strokeLinejoin="round">
+          {title && <title>{title}</title>}
+          <rect x="9" y="9" width="13" height="13" rx="2" />
+          <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+        </svg>
+      );
+    case "play":
+      return (
+        <svg {...common} viewBox="0 0 24 24" fill="currentColor" stroke="none">
+          {title && <title>{title}</title>}
+          <path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l10.6-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14Z" />
         </svg>
       );
     default:

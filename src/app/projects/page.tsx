@@ -6,6 +6,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Reveal } from "@/components/ui/Reveal";
 import { Icon } from "@/components/ui/Icon";
 import { ChipRow } from "@/components/ui/Chip";
+import { DemoVideo } from "@/components/ui/DemoVideo";
 import { FLAGSHIP, ECOSYSTEM, EARLIER_WORK, EARLIER_WORK_ERA, NOW } from "@/lib/content";
 
 export const metadata: Metadata = {
@@ -149,7 +150,11 @@ export default function ProjectsPage() {
             <div className="earlier-grid" style={{ marginTop: "2.25rem" }}>
               {EARLIER_WORK.map((p, i) => {
                 const isVideo = p.image.endsWith(".mp4");
-                const media = isVideo ? (
+                // A card wrapped in a link cannot hold a button, so the demo
+                // control is only offered on unlinked cards (PetCare today).
+                const media = p.video && !p.url ? (
+                  <DemoVideo src={p.video} poster={p.image} name={p.name} />
+                ) : isVideo ? (
                   <video src={p.image} muted loop playsInline style={{ width: "100%", height: "100%", objectFit: "cover" }} />
                 ) : (
                   <Image src={p.image} alt={p.name} fill sizes="(max-width: 720px) 90vw, 360px" style={{ objectFit: "cover" }} />

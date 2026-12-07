@@ -7,6 +7,7 @@ import { Reveal } from "@/components/ui/Reveal";
 import { Icon } from "@/components/ui/Icon";
 import { ChipRow } from "@/components/ui/Chip";
 import { DownloadResume } from "@/components/ui/DownloadResume";
+import { RESUME_MD_URL } from "@/lib/resume-markdown";
 import { PROFILE, SOCIALS, ACHIEVEMENTS } from "@/lib/content";
 import { JOBS, PROJECT_GROUPS, SKILL_GROUPS, EDUCATION, SUMMARY } from "@/lib/resume-data";
 
@@ -42,7 +43,7 @@ export default function ResumePage() {
                 <span style={{ display: "inline-flex", alignItems: "center", gap: "0.4rem" }}><Icon name="mail" size={15} /> {PROFILE.email}</span>
               </div>
               <div style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem" }}>
-                <DownloadResume />
+                <DownloadResume mdUrl={RESUME_MD_URL} />
                 <a href={GITHUB.href} target="_blank" rel="noopener noreferrer" className="btn btn-ghost">
                   <Icon name="github" size={16} /> GitHub
                 </a>

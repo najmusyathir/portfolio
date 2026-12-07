@@ -141,6 +141,9 @@ export interface EarlierProject {
   date: string;
   url: string | null;
   image: string;
+  /** Optional demo video. Loaded only when the visitor presses "Watch demo";
+   *  `image` stays the thumbnail and the video poster. */
+  video?: string;
   /** Honest caveat shown on the card. */
   note: string;
 }
@@ -181,6 +184,7 @@ export const EARLIER_WORK: EarlierProject[] = [
     date: "Mar 2025",
     url: null,
     image: "/petcare.jpg",
+    video: "/petcare-demo.mp4",
     note: "Coursework build · not publicly hosted",
   },
 ];
